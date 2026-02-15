@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/usr/include/libpng16 -I/usr/include/webp -isystem /usr/include/SDL2
+CXX_INCLUDES = -I/usr/include/libpng16 -I/usr/include/webp -I/home/joel/.source/ballgrabber/src/Engine/Core -I/home/joel/.source/ballgrabber/src/Engine/Graphics -I/home/joel/.source/ballgrabber/src/Engine/Math -I/home/joel/.source/ballgrabber/src/Game/Entities -I/home/joel/.source/ballgrabber/src/Game/World -I/home/joel/.source/ballgrabber/include -isystem /usr/include/SDL2
 
 CXX_FLAGS = -std=gnu++17
 

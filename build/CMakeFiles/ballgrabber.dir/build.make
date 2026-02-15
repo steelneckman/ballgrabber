@@ -69,32 +69,112 @@ include CMakeFiles/ballgrabber.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/ballgrabber.dir/flags.make
 
-CMakeFiles/ballgrabber.dir/src/main.cpp.o: CMakeFiles/ballgrabber.dir/flags.make
-CMakeFiles/ballgrabber.dir/src/main.cpp.o: /home/joel/.source/ballgrabber/src/main.cpp
-CMakeFiles/ballgrabber.dir/src/main.cpp.o: CMakeFiles/ballgrabber.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/joel/.source/ballgrabber/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/ballgrabber.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ballgrabber.dir/src/main.cpp.o -MF CMakeFiles/ballgrabber.dir/src/main.cpp.o.d -o CMakeFiles/ballgrabber.dir/src/main.cpp.o -c /home/joel/.source/ballgrabber/src/main.cpp
+CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.o: CMakeFiles/ballgrabber.dir/flags.make
+CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.o: /home/joel/.source/ballgrabber/src/Engine/Core/Camera.cpp
+CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.o: CMakeFiles/ballgrabber.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/joel/.source/ballgrabber/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.o -MF CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.o.d -o CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.o -c /home/joel/.source/ballgrabber/src/Engine/Core/Camera.cpp
 
-CMakeFiles/ballgrabber.dir/src/main.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ballgrabber.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/joel/.source/ballgrabber/src/main.cpp > CMakeFiles/ballgrabber.dir/src/main.cpp.i
+CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/joel/.source/ballgrabber/src/Engine/Core/Camera.cpp > CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.i
 
-CMakeFiles/ballgrabber.dir/src/main.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ballgrabber.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/joel/.source/ballgrabber/src/main.cpp -o CMakeFiles/ballgrabber.dir/src/main.cpp.s
+CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/joel/.source/ballgrabber/src/Engine/Core/Camera.cpp -o CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.s
+
+CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.o: CMakeFiles/ballgrabber.dir/flags.make
+CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.o: /home/joel/.source/ballgrabber/src/Engine/Graphics/TextureManager.cpp
+CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.o: CMakeFiles/ballgrabber.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/joel/.source/ballgrabber/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.o -MF CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.o.d -o CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.o -c /home/joel/.source/ballgrabber/src/Engine/Graphics/TextureManager.cpp
+
+CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/joel/.source/ballgrabber/src/Engine/Graphics/TextureManager.cpp > CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.i
+
+CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/joel/.source/ballgrabber/src/Engine/Graphics/TextureManager.cpp -o CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.s
+
+CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.o: CMakeFiles/ballgrabber.dir/flags.make
+CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.o: /home/joel/.source/ballgrabber/src/Game/Entities/Entity.cpp
+CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.o: CMakeFiles/ballgrabber.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/joel/.source/ballgrabber/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.o -MF CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.o.d -o CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.o -c /home/joel/.source/ballgrabber/src/Game/Entities/Entity.cpp
+
+CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/joel/.source/ballgrabber/src/Game/Entities/Entity.cpp > CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.i
+
+CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/joel/.source/ballgrabber/src/Game/Entities/Entity.cpp -o CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.s
+
+CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.o: CMakeFiles/ballgrabber.dir/flags.make
+CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.o: /home/joel/.source/ballgrabber/src/Game/World/Chunk.cpp
+CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.o: CMakeFiles/ballgrabber.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/joel/.source/ballgrabber/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.o -MF CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.o.d -o CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.o -c /home/joel/.source/ballgrabber/src/Game/World/Chunk.cpp
+
+CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/joel/.source/ballgrabber/src/Game/World/Chunk.cpp > CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.i
+
+CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/joel/.source/ballgrabber/src/Game/World/Chunk.cpp -o CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.s
+
+CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.o: CMakeFiles/ballgrabber.dir/flags.make
+CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.o: /home/joel/.source/ballgrabber/src/Game/World/World.cpp
+CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.o: CMakeFiles/ballgrabber.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/joel/.source/ballgrabber/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.o -MF CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.o.d -o CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.o -c /home/joel/.source/ballgrabber/src/Game/World/World.cpp
+
+CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/joel/.source/ballgrabber/src/Game/World/World.cpp > CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.i
+
+CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/joel/.source/ballgrabber/src/Game/World/World.cpp -o CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.s
+
+CMakeFiles/ballgrabber.dir/src/Game/main.cpp.o: CMakeFiles/ballgrabber.dir/flags.make
+CMakeFiles/ballgrabber.dir/src/Game/main.cpp.o: /home/joel/.source/ballgrabber/src/Game/main.cpp
+CMakeFiles/ballgrabber.dir/src/Game/main.cpp.o: CMakeFiles/ballgrabber.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/joel/.source/ballgrabber/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/ballgrabber.dir/src/Game/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ballgrabber.dir/src/Game/main.cpp.o -MF CMakeFiles/ballgrabber.dir/src/Game/main.cpp.o.d -o CMakeFiles/ballgrabber.dir/src/Game/main.cpp.o -c /home/joel/.source/ballgrabber/src/Game/main.cpp
+
+CMakeFiles/ballgrabber.dir/src/Game/main.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ballgrabber.dir/src/Game/main.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/joel/.source/ballgrabber/src/Game/main.cpp > CMakeFiles/ballgrabber.dir/src/Game/main.cpp.i
+
+CMakeFiles/ballgrabber.dir/src/Game/main.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ballgrabber.dir/src/Game/main.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/joel/.source/ballgrabber/src/Game/main.cpp -o CMakeFiles/ballgrabber.dir/src/Game/main.cpp.s
 
 # Object files for target ballgrabber
 ballgrabber_OBJECTS = \
-"CMakeFiles/ballgrabber.dir/src/main.cpp.o"
+"CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.o" \
+"CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.o" \
+"CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.o" \
+"CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.o" \
+"CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.o" \
+"CMakeFiles/ballgrabber.dir/src/Game/main.cpp.o"
 
 # External object files for target ballgrabber
 ballgrabber_EXTERNAL_OBJECTS =
 
-ballgrabber: CMakeFiles/ballgrabber.dir/src/main.cpp.o
+ballgrabber: CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.o
+ballgrabber: CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.o
+ballgrabber: CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.o
+ballgrabber: CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.o
+ballgrabber: CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.o
+ballgrabber: CMakeFiles/ballgrabber.dir/src/Game/main.cpp.o
 ballgrabber: CMakeFiles/ballgrabber.dir/build.make
 ballgrabber: /usr/lib/x86_64-linux-gnu/libSDL2.so
 ballgrabber: CMakeFiles/ballgrabber.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/joel/.source/ballgrabber/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable ballgrabber"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/joel/.source/ballgrabber/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking CXX executable ballgrabber"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/ballgrabber.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

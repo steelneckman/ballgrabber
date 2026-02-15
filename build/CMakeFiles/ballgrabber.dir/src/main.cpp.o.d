@@ -302,4 +302,8 @@ CMakeFiles/ballgrabber.dir/src/main.cpp.o: \
  /usr/include/c++/13/bits/stl_uninitialized.h \
  /usr/include/c++/13/bits/stl_vector.h \
  /usr/include/c++/13/bits/stl_bvector.h \
- /usr/include/c++/13/bits/vector.tcc
+ /usr/include/c++/13/bits/vector.tcc \
+ /home/joel/.source/ballgrabber/src/IsoMath.h \
+ /home/joel/.source/ballgrabber/src/Camera.h \
+ /home/joel/.source/ballgrabber/src/Entity.h \
+ /home/joel/.source/ballgrabber/src/TextureManager.h

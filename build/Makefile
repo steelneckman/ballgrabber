@@ -129,29 +129,149 @@ ballgrabber/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/build
 .PHONY : ballgrabber/fast
 
-src/main.o: src/main.cpp.o
-.PHONY : src/main.o
+src/Engine/Core/Camera.o: src/Engine/Core/Camera.cpp.o
+.PHONY : src/Engine/Core/Camera.o
 
 # target to build an object file
-src/main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/main.cpp.o
-.PHONY : src/main.cpp.o
+src/Engine/Core/Camera.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.o
+.PHONY : src/Engine/Core/Camera.cpp.o
 
-src/main.i: src/main.cpp.i
-.PHONY : src/main.i
+src/Engine/Core/Camera.i: src/Engine/Core/Camera.cpp.i
+.PHONY : src/Engine/Core/Camera.i
 
 # target to preprocess a source file
-src/main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/main.cpp.i
-.PHONY : src/main.cpp.i
+src/Engine/Core/Camera.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.i
+.PHONY : src/Engine/Core/Camera.cpp.i
 
-src/main.s: src/main.cpp.s
-.PHONY : src/main.s
+src/Engine/Core/Camera.s: src/Engine/Core/Camera.cpp.s
+.PHONY : src/Engine/Core/Camera.s
 
 # target to generate assembly for a file
-src/main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/main.cpp.s
-.PHONY : src/main.cpp.s
+src/Engine/Core/Camera.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Engine/Core/Camera.cpp.s
+.PHONY : src/Engine/Core/Camera.cpp.s
+
+src/Engine/Graphics/TextureManager.o: src/Engine/Graphics/TextureManager.cpp.o
+.PHONY : src/Engine/Graphics/TextureManager.o
+
+# target to build an object file
+src/Engine/Graphics/TextureManager.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.o
+.PHONY : src/Engine/Graphics/TextureManager.cpp.o
+
+src/Engine/Graphics/TextureManager.i: src/Engine/Graphics/TextureManager.cpp.i
+.PHONY : src/Engine/Graphics/TextureManager.i
+
+# target to preprocess a source file
+src/Engine/Graphics/TextureManager.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.i
+.PHONY : src/Engine/Graphics/TextureManager.cpp.i
+
+src/Engine/Graphics/TextureManager.s: src/Engine/Graphics/TextureManager.cpp.s
+.PHONY : src/Engine/Graphics/TextureManager.s
+
+# target to generate assembly for a file
+src/Engine/Graphics/TextureManager.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Engine/Graphics/TextureManager.cpp.s
+.PHONY : src/Engine/Graphics/TextureManager.cpp.s
+
+src/Game/Entities/Entity.o: src/Game/Entities/Entity.cpp.o
+.PHONY : src/Game/Entities/Entity.o
+
+# target to build an object file
+src/Game/Entities/Entity.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.o
+.PHONY : src/Game/Entities/Entity.cpp.o
+
+src/Game/Entities/Entity.i: src/Game/Entities/Entity.cpp.i
+.PHONY : src/Game/Entities/Entity.i
+
+# target to preprocess a source file
+src/Game/Entities/Entity.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.i
+.PHONY : src/Game/Entities/Entity.cpp.i
+
+src/Game/Entities/Entity.s: src/Game/Entities/Entity.cpp.s
+.PHONY : src/Game/Entities/Entity.s
+
+# target to generate assembly for a file
+src/Game/Entities/Entity.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Game/Entities/Entity.cpp.s
+.PHONY : src/Game/Entities/Entity.cpp.s
+
+src/Game/World/Chunk.o: src/Game/World/Chunk.cpp.o
+.PHONY : src/Game/World/Chunk.o
+
+# target to build an object file
+src/Game/World/Chunk.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.o
+.PHONY : src/Game/World/Chunk.cpp.o
+
+src/Game/World/Chunk.i: src/Game/World/Chunk.cpp.i
+.PHONY : src/Game/World/Chunk.i
+
+# target to preprocess a source file
+src/Game/World/Chunk.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.i
+.PHONY : src/Game/World/Chunk.cpp.i
+
+src/Game/World/Chunk.s: src/Game/World/Chunk.cpp.s
+.PHONY : src/Game/World/Chunk.s
+
+# target to generate assembly for a file
+src/Game/World/Chunk.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Game/World/Chunk.cpp.s
+.PHONY : src/Game/World/Chunk.cpp.s
+
+src/Game/World/World.o: src/Game/World/World.cpp.o
+.PHONY : src/Game/World/World.o
+
+# target to build an object file
+src/Game/World/World.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.o
+.PHONY : src/Game/World/World.cpp.o
+
+src/Game/World/World.i: src/Game/World/World.cpp.i
+.PHONY : src/Game/World/World.i
+
+# target to preprocess a source file
+src/Game/World/World.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.i
+.PHONY : src/Game/World/World.cpp.i
+
+src/Game/World/World.s: src/Game/World/World.cpp.s
+.PHONY : src/Game/World/World.s
+
+# target to generate assembly for a file
+src/Game/World/World.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Game/World/World.cpp.s
+.PHONY : src/Game/World/World.cpp.s
+
+src/Game/main.o: src/Game/main.cpp.o
+.PHONY : src/Game/main.o
+
+# target to build an object file
+src/Game/main.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Game/main.cpp.o
+.PHONY : src/Game/main.cpp.o
+
+src/Game/main.i: src/Game/main.cpp.i
+.PHONY : src/Game/main.i
+
+# target to preprocess a source file
+src/Game/main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Game/main.cpp.i
+.PHONY : src/Game/main.cpp.i
+
+src/Game/main.s: src/Game/main.cpp.s
+.PHONY : src/Game/main.s
+
+# target to generate assembly for a file
+src/Game/main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/src/Game/main.cpp.s
+.PHONY : src/Game/main.cpp.s
 
 # Help Target
 help:
@@ -162,9 +282,24 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... ballgrabber"
-	@echo "... src/main.o"
-	@echo "... src/main.i"
-	@echo "... src/main.s"
+	@echo "... src/Engine/Core/Camera.o"
+	@echo "... src/Engine/Core/Camera.i"
+	@echo "... src/Engine/Core/Camera.s"
+	@echo "... src/Engine/Graphics/TextureManager.o"
+	@echo "... src/Engine/Graphics/TextureManager.i"
+	@echo "... src/Engine/Graphics/TextureManager.s"
+	@echo "... src/Game/Entities/Entity.o"
+	@echo "... src/Game/Entities/Entity.i"
+	@echo "... src/Game/Entities/Entity.s"
+	@echo "... src/Game/World/Chunk.o"
+	@echo "... src/Game/World/Chunk.i"
+	@echo "... src/Game/World/Chunk.s"
+	@echo "... src/Game/World/World.o"
+	@echo "... src/Game/World/World.i"
+	@echo "... src/Game/World/World.s"
+	@echo "... src/Game/main.o"
+	@echo "... src/Game/main.i"
+	@echo "... src/Game/main.s"
 .PHONY : help
 
 

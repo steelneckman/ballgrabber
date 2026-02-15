@@ -81,12 +81,12 @@ clean: CMakeFiles/ballgrabber.dir/clean
 CMakeFiles/ballgrabber.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ballgrabber.dir/build.make CMakeFiles/ballgrabber.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/joel/.source/ballgrabber/build/CMakeFiles --progress-num=1,2 "Built target ballgrabber"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/joel/.source/ballgrabber/build/CMakeFiles --progress-num=1,2,3,4,5,6,7 "Built target ballgrabber"
 .PHONY : CMakeFiles/ballgrabber.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/ballgrabber.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/joel/.source/ballgrabber/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/joel/.source/ballgrabber/build/CMakeFiles 7
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/ballgrabber.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/joel/.source/ballgrabber/build/CMakeFiles 0
 .PHONY : CMakeFiles/ballgrabber.dir/rule
