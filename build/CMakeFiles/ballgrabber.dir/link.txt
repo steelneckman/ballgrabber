@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/ballgrabber.dir/src/main.cpp.o -o ballgrabber  /usr/lib/x86_64-linux-gnu/libSDL2.so -lSDL2_image -lSDL2 

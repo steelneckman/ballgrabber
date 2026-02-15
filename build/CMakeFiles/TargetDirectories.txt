@@ -1,0 +1,3 @@
+/home/joel/.source/ballgrabber/build/CMakeFiles/ballgrabber.dir
+/home/joel/.source/ballgrabber/build/CMakeFiles/edit_cache.dir
+/home/joel/.source/ballgrabber/build/CMakeFiles/rebuild_cache.dir
